@@ -5,7 +5,7 @@
 | App | What it does | Runs on |
 | --- | --- | --- |
 | [**Projects**](https://bergwork.app/projects/) | Shows files, mail, tasks, Teams chat and calendar of Microsoft 365 by project | Windows, Linux, Android · [Download](https://bergwork.app/download/projects/) · [Web demo](https://bergwork.app/demo/projects/?seed=allgemein&lang=en) |
-| [**PDF**](https://bergwork.app/pdf/) | Edits text, images and drawings directly in existing PDF files, redacts, signs and recognises text | Windows, Linux · [Download](https://bergwork.app/download/pdf/) · [In the browser](https://fernwork.net/tools/pdf-tools) |
+| [**PDF**](https://bergwork.app/pdf/) | Edits text, images and drawings directly in existing PDF files, redacts, signs and recognises text | Windows, Linux, Android · [Download](https://bergwork.app/download/pdf/) · [In the browser](https://fernwork.net/tools/pdf-tools) |
 | [**Image**](https://bergwork.app/image/) | Edits photos and graphics in layers, from background removal to export | Windows, Linux · [Download](https://bergwork.app/download/image/) · [In the browser](https://fernwork.net/tools/image-pro) |
 
 ![berg:work Projects: the overview of all projects, with sample data](projects.png)
